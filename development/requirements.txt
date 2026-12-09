@@ -1,0 +1,17 @@
+torch
+torchaudio
+transformers>=4.40
+dash>=3.0
+dash-bootstrap-components
+plotly
+pandas
+pyarrow
+soundfile
+librosa
+scikit-learn
+openai-whisper
+python-dotenv
+nltk
+gTTS
+fpdf2
+pytest

@@ -1,0 +1,13 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/405 [00:00<?, ?it/s]Loading weights: 100%|██████████| 405/405 [00:00<00:00, 9516.86it/s]
+Loading weights:   0%|          | 0/212 [00:00<?, ?it/s]Loading weights:   5%|▍         | 10/212 [00:00<00:02, 74.79it/s]Loading weights:   8%|▊         | 18/212 [00:01<00:13, 14.35it/s]Loading weights:  10%|█         | 22/212 [00:01<00:13, 14.26it/s]Loading weights:  12%|█▏        | 25/212 [00:01<00:17, 10.40it/s]Loading weights:  13%|█▎        | 27/212 [00:02<00:16, 11.37it/s]Loading weights:  22%|██▏       | 47/212 [00:03<00:10, 16.08it/s]Loading weights:  23%|██▎       | 49/212 [00:03<00:10, 15.89it/s]Loading weights:  28%|██▊       | 59/212 [00:03<00:07, 20.82it/s]Loading weights:  29%|██▉       | 62/212 [00:03<00:07, 20.90it/s]Loading weights:  34%|███▍      | 73/212 [00:03<00:04, 28.27it/s]Loading weights:  38%|███▊      | 80/212 [00:04<00:04, 29.46it/s]Loading weights:  40%|███▉      | 84/212 [00:04<00:07, 16.17it/s]Loading weights:  41%|████      | 87/212 [00:04<00:07, 16.65it/s]Loading weights:  42%|████▏     | 90/212 [00:05<00:08, 13.66it/s]Loading weights:  43%|████▎     | 92/212 [00:05<00:08, 14.18it/s]Loading weights:  44%|████▍     | 94/212 [00:05<00:08, 14.13it/s]Loading weights:  66%|██████▌   | 140/212 [00:05<00:00, 83.06it/s]Loading weights:  96%|█████████▌| 203/212 [00:05<00:00, 161.12it/s]Loading weights: 100%|██████████| 212/212 [00:05<00:00, 36.39it/s] 
+[transformers] [1mWav2Vec2ForCTC LOAD REPORT[0m from: facebook/wav2vec2-base-960h
+Key                        | Status  | 
+---------------------------+---------+-
+wav2vec2.masked_spec_embed | MISSING | 
+
+Notes:
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[EVAL] done in 197.4s -> C:\Users\User\Documents\FYP - SPEAKTRAINEER\development\data\results\model_comparison.json
+[EVAL] phoneme_timit: F1=0.3226 P=0.25 R=0.4545 tau=-1.2
+[EVAL] char_base: F1=0.4615 P=0.3214 R=0.8182 tau=1.0
